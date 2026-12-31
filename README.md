@@ -36,6 +36,7 @@
 
 | Project | What it does | Stack |
 |:--|:--|:--|
+| [**orderbook**](https://github.com/EmanuelTurko/orderbook) | Order book and matching engine that many clients trade on at once. Raw Linux sockets, a single engine thread, 6.8M orders per second in memory, and a live terminal screen. | `C++20` `TCP` `Python` |
 | [**compiler**](https://github.com/EmanuelTurko/compiler) | Compiles a C-like language to x86-64 assembly. Lexer, recursive-descent parser, AST, codegen for functions, loops and scopes. | `C++20` `x86-64` |
 | [**redis**](https://github.com/EmanuelTurko/redis) | In-memory key-value server. `poll()` event loop, progressive-rehash hashtable, AVL sorted sets, TTL heap, thread pool. | `C++17` `TCP` |
 | [**site**](https://github.com/EmanuelTurko/site) | My portfolio site, with an HTTP backend in C++ on Boost.Asio/Beast. | `C++` `Boost` |
